@@ -3,7 +3,7 @@
 ## Notes: Real-time multilingual WoW chat translator with gaming glossary, instant chronological display, and auto-reply language detection.
 ## Notes-frFR: Traducteur de chat WoW temps réel (mode Rapide & IA) intégré au chat officiel — Glossaire gaming, ordre chronologique instantané et réponse auto par canal/MP.
 ## Author: Grimtag (Pro-Gamer)
-## Version: 10.9.1
+## Version: 10.9.2
 ## Category: Chat
 ## X-Category: Chat & Communication
 ## X-Website: https://pro-gamer.fr

@@ -1,18 +1,18 @@
 {
-    "version":  "10.9.1",
-    "tag":  "v10.9.1",
-    "publishedAtUtc":  "2026-12-09T17:47:48Z",
-    "changelog":  "v10.9.1 : Fix troncature GTX multi-phrases, protection \u003cGuilde\u003e \u0026 URLs, +18 regles glossaire WoW (mats/compos, LFM/LFW/LF/WTO, premade, monture 100%, portail, torse, collier)",
+    "version":  "10.9.2",
+    "tag":  "v10.9.2",
+    "publishedAtUtc":  "2026-12-09T21:13:01Z",
+    "changelog":  "v10.9.2 : Fix curseur gantelet WoW sur le chat (filtrage des 16 curseurs Windows \u003c-\u003e / ↕ + verrouillage sur le pointeur principal WoW)",
     "setupUrl":  "https://github.com/Grim-tag/PGM-Lingo-WoW-Releases/releases/latest/download/PGM-Lingo-WoW-Setup.exe",
-    "setupSha256":  "d60b45a4fe924098d71e30acff2a149eee5750963f83b54f9c35702d7dae550b",
+    "setupSha256":  "4109087930cd7acabe3aea880650db18de1d94bd914732381f42cf966aea0bb9",
     "exeUrl":  "https://github.com/Grim-tag/PGM-Lingo-WoW-Releases/releases/latest/download/PGM-Lingo-WoW.exe",
-    "exeSha256":  "345ff93c9c75969ae454f38887ea27973c21e6458e947da0afb6a490a0d53150",
+    "exeSha256":  "12e2efcea42d510bc9899d334753e2569b5552d9e8a2df38fac4fa9de1fd54b0",
     "addonZipUrl":  "https://github.com/Grim-tag/PGM-Lingo-WoW-Releases/releases/latest/download/PGMLingo.zip",
-    "addonZipSha256":  "0a1900b65e5886c209d06b4ea849bf9f4d6ae3fcc8a20271a5a9b6a676bc47c5",
+    "addonZipSha256":  "13099863d8771b7e786c139cdc4892e874ef2dfc0e455014634c718139deecbb",
     "luaUrl":  "https://github.com/Grim-tag/PGM-Lingo-WoW-Releases/releases/latest/download/PGMLingo.lua",
     "luaSha256":  "a8db302e15c5c401611b562ffb66e6c5b6062d148863ac6682d9f75f69ad156f",
     "tocUrl":  "https://github.com/Grim-tag/PGM-Lingo-WoW-Releases/releases/latest/download/PGMLingo.toc",
-    "tocSha256":  "114e20a493d4258451947ec9b7e336783dba002c6bcb02987fb80fcd8687ae47",
+    "tocSha256":  "b5031b2fe68a5729376122dafcc334ea2608885602809f5e8d190ecf0f569814",
     "glossaryUrl":  "https://github.com/Grim-tag/PGM-Lingo-WoW-Releases/releases/latest/download/wow-glossary.json",
-    "glossarySha256":  "7c8068369ca98eb4c39133c2eeeb97ee97429e2dde122da99c0dcbef80573cd8"
+    "glossarySha256":  "9ce63c7b4452dbf5d2590abb61352966143e2ad532c3524a69946825ca0b70ba"
 }
