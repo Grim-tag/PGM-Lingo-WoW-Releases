@@ -1,0 +1,18 @@
+{
+    "version":  "10.9.0",
+    "tag":  "v10.9.0",
+    "publishedAtUtc":  "2026-12-09T16:40:23Z",
+    "changelog":  "v10.9.0 : Installeur multi-versions WoW, auto-updater SHA-256, onglet natif Bug/Idee et moteur Zero-Taint",
+    "setupUrl":  "https://github.com/Grim-tag/PGM-Lingo-WoW-Releases/releases/latest/download/PGM-Lingo-WoW-Setup.exe",
+    "setupSha256":  "0347d619243d526d4c52eee339428807dff2bab4c10e8efe9887e5dc383c1bed",
+    "exeUrl":  "https://github.com/Grim-tag/PGM-Lingo-WoW-Releases/releases/latest/download/PGM-Lingo-WoW.exe",
+    "exeSha256":  "2f339fec58d5be741eb2c75ff2945bea5a3022656d8a66291ceb2d6bf2caf640",
+    "addonZipUrl":  "https://github.com/Grim-tag/PGM-Lingo-WoW-Releases/releases/latest/download/PGMLingo.zip",
+    "addonZipSha256":  "6fc84251a2acbdb09db537995bd10efa31f21fa528c95512a02ed4187eb37d97",
+    "luaUrl":  "https://github.com/Grim-tag/PGM-Lingo-WoW-Releases/releases/latest/download/PGMLingo.lua",
+    "luaSha256":  "a8db302e15c5c401611b562ffb66e6c5b6062d148863ac6682d9f75f69ad156f",
+    "tocUrl":  "https://github.com/Grim-tag/PGM-Lingo-WoW-Releases/releases/latest/download/PGMLingo.toc",
+    "tocSha256":  "ed57f4e0e93648418754c578f01afa3b5cc39b9f2d2dac2c874fa29b80004fd8",
+    "glossaryUrl":  "https://github.com/Grim-tag/PGM-Lingo-WoW-Releases/releases/latest/download/wow-glossary.json",
+    "glossarySha256":  "9ce63c7b4452dbf5d2590abb61352966143e2ad532c3524a69946825ca0b70ba"
+}

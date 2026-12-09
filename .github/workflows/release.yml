@@ -1,0 +1,31 @@
+name: Publish GitHub Release
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Create GitHub Release with compiled assets
+        uses: softprops/action-gh-release@v2
+        with:
+          name: "PGM Lingo WoW ${{ github.ref_name }}"
+          generate_release_notes: true
+          make_latest: true
+          files: |
+            dist/PGM-Lingo-WoW-Setup.exe
+            dist/PGM-Lingo-WoW.exe
+            dist/PGMLingo.zip
+            dist/PGMLingo.lua
+            dist/PGMLingo.toc
+            dist/wow-glossary.json
+            dist/version.json
