@@ -1,18 +1,18 @@
 {
-    "version":  "10.9.0",
-    "tag":  "v10.9.0",
-    "publishedAtUtc":  "2026-12-09T16:40:23Z",
-    "changelog":  "v10.9.0 : Installeur multi-versions WoW, auto-updater SHA-256, onglet natif Bug/Idee et moteur Zero-Taint",
+    "version":  "10.9.1",
+    "tag":  "v10.9.1",
+    "publishedAtUtc":  "2026-12-09T17:47:48Z",
+    "changelog":  "v10.9.1 : Fix troncature GTX multi-phrases, protection \u003cGuilde\u003e \u0026 URLs, +18 regles glossaire WoW (mats/compos, LFM/LFW/LF/WTO, premade, monture 100%, portail, torse, collier)",
     "setupUrl":  "https://github.com/Grim-tag/PGM-Lingo-WoW-Releases/releases/latest/download/PGM-Lingo-WoW-Setup.exe",
-    "setupSha256":  "0347d619243d526d4c52eee339428807dff2bab4c10e8efe9887e5dc383c1bed",
+    "setupSha256":  "d60b45a4fe924098d71e30acff2a149eee5750963f83b54f9c35702d7dae550b",
     "exeUrl":  "https://github.com/Grim-tag/PGM-Lingo-WoW-Releases/releases/latest/download/PGM-Lingo-WoW.exe",
-    "exeSha256":  "2f339fec58d5be741eb2c75ff2945bea5a3022656d8a66291ceb2d6bf2caf640",
+    "exeSha256":  "345ff93c9c75969ae454f38887ea27973c21e6458e947da0afb6a490a0d53150",
     "addonZipUrl":  "https://github.com/Grim-tag/PGM-Lingo-WoW-Releases/releases/latest/download/PGMLingo.zip",
-    "addonZipSha256":  "6fc84251a2acbdb09db537995bd10efa31f21fa528c95512a02ed4187eb37d97",
+    "addonZipSha256":  "0a1900b65e5886c209d06b4ea849bf9f4d6ae3fcc8a20271a5a9b6a676bc47c5",
     "luaUrl":  "https://github.com/Grim-tag/PGM-Lingo-WoW-Releases/releases/latest/download/PGMLingo.lua",
     "luaSha256":  "a8db302e15c5c401611b562ffb66e6c5b6062d148863ac6682d9f75f69ad156f",
     "tocUrl":  "https://github.com/Grim-tag/PGM-Lingo-WoW-Releases/releases/latest/download/PGMLingo.toc",
-    "tocSha256":  "ed57f4e0e93648418754c578f01afa3b5cc39b9f2d2dac2c874fa29b80004fd8",
+    "tocSha256":  "114e20a493d4258451947ec9b7e336783dba002c6bcb02987fb80fcd8687ae47",
     "glossaryUrl":  "https://github.com/Grim-tag/PGM-Lingo-WoW-Releases/releases/latest/download/wow-glossary.json",
-    "glossarySha256":  "9ce63c7b4452dbf5d2590abb61352966143e2ad532c3524a69946825ca0b70ba"
+    "glossarySha256":  "7c8068369ca98eb4c39133c2eeeb97ee97429e2dde122da99c0dcbef80573cd8"
 }
