@@ -1,18 +1,18 @@
 {
     "version":  "10.9.3",
     "tag":  "v10.9.3",
-    "publishedAtUtc":  "2026-12-25T15:42:54Z",
-    "changelog":  "v10.9.3 : Moteur multi-fallback anti-429 (GTX -\u003e Clients5 -\u003e MyMemory), zero empoisonnement cache, glossaire v1.2.0 (mats/LFW/tips/wep/tdc/AH/tag bg/bio/demo) et pre-filtre FR renforce",
+    "publishedAtUtc":  "2026-12-25T15:43:49Z",
+    "changelog":  "v10.9.3 : Moteur multi-fallback anti-429 (GTX -\u003e Clients5 -\u003e MyMemory), zero empoisonnement cache, glossaire v1.2.0 (mats/LFW/tips/wep/tdc/AH/tag bg/bio/demo), pre-filtre FR renforce et protection anti-downgrade",
     "setupUrl":  "https://github.com/Grim-tag/PGM-Lingo-WoW-Releases/releases/latest/download/PGM-Lingo-WoW-Setup.exe",
-    "setupSha256":  "9ca0fd557604d1847fd1037547e40ae515ba3724a2f9de768376d0b7a5d3bc6a",
+    "setupSha256":  "caa2f86e762fbd6054c24e1c40af8b2e57d33e6d580177bcb5973d3cc780d43f",
     "exeUrl":  "https://github.com/Grim-tag/PGM-Lingo-WoW-Releases/releases/latest/download/PGM-Lingo-WoW.exe",
-    "exeSha256":  "7d850a343f415e4379aea024ef391170f810e06c1229986779d6786cc3f690f6",
+    "exeSha256":  "e9463963d243d03e158299e2567e3140a3ab858582c2d51cd6520978bd602a98",
     "addonZipUrl":  "https://github.com/Grim-tag/PGM-Lingo-WoW-Releases/releases/latest/download/PGMLingo.zip",
-    "addonZipSha256":  "533a8a04a18d2c8e3b6cbf0f81c1c6075f5149585fbce92e24002b8ec81335f9",
+    "addonZipSha256":  "938c62a046d2b40b2a01edcd191e823dea0c332dea890b51adb18af3419ec0bf",
     "luaUrl":  "https://github.com/Grim-tag/PGM-Lingo-WoW-Releases/releases/latest/download/PGMLingo.lua",
     "luaSha256":  "a8db302e15c5c401611b562ffb66e6c5b6062d148863ac6682d9f75f69ad156f",
     "tocUrl":  "https://github.com/Grim-tag/PGM-Lingo-WoW-Releases/releases/latest/download/PGMLingo.toc",
-    "tocSha256":  "b5031b2fe68a5729376122dafcc334ea2608885602809f5e8d190ecf0f569814",
+    "tocSha256":  "f762e438c9105c07a3a3d7a00553ee2a94047c12a5d5274f70cab4637dc03d13",
     "glossaryUrl":  "https://github.com/Grim-tag/PGM-Lingo-WoW-Releases/releases/latest/download/wow-glossary.json",
-    "glossarySha256":  "9ce63c7b4452dbf5d2590abb61352966143e2ad532c3524a69946825ca0b70ba"
+    "glossarySha256":  "eafbcd965b0e858bdcb14d00375cb6a9397a1591888dfc322cfc2175b2b893db"
 }
