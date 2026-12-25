@@ -656,6 +656,13 @@ local function PaintMessagePacket(pkt)
     end
 end
 
+local function QueueOpenApiSettingsWindow()
+    table.insert(msgQueue, 1, {
+        r = 255, g = 255, b = 255,
+        payload = "\007A"
+    })
+end
+
 local function QueueNativeFeedbackSubmission(catLabel, authorStr, commentStr, incChat, incTech, incLua, incAddons, incShot)
     local safeCat = string.gsub(tostring(catLabel or "Autre retour"), "[|\r\n]", " ")
     local safeAuthor = string.gsub(tostring(authorStr or ""), "[|\r\n]", " ")
@@ -1415,7 +1422,7 @@ local function BuildOptionsWindow()
 
     local f = CreateFrame("Frame", "PGMLingoOptionsFrame", UIParent, BACKDROP_TMPL)
     f:SetWidth(432)
-    f:SetHeight(442)
+    f:SetHeight(472)
     f:SetPoint("CENTER", UIParent, "CENTER", 0, 35)
     f:SetFrameStrata("DIALOG")
     f:EnableMouse(true)
@@ -1509,25 +1516,30 @@ local function BuildOptionsWindow()
         end)
     end
 
-    local secEng = CreateWoWSectionBox(p1, 0, -124, 396, 56, "Moteur de traduction")
-    local bFast = CreateWoWNativeButton(secEng, 182, 22, "Rapide GTX (~90 ms)", function()
+    local secEng = CreateWoWSectionBox(p1, 0, -124, 396, 86, "Moteur de traduction & Clés API gratuites")
+    local bFast = CreateWoWNativeButton(secEng, 182, 22, "Gratuit (Sans clé)", function()
         PGMLingoWoWDB.engine = "FAST"
         QueueSettingsSyncPacket()
         RefreshNativeMiniBar()
     end)
     bFast:SetPoint("TOPLEFT", secEng, "TOPLEFT", 10, -24)
-    local bAi = CreateWoWNativeButton(secEng, 182, 22, "IA Gemini Flash-Lite", function()
+    local bAi = CreateWoWNativeButton(secEng, 182, 22, "Ma clé API (IA / DeepL)", function()
         PGMLingoWoWDB.engine = "AI"
         QueueSettingsSyncPacket()
         RefreshNativeMiniBar()
     end)
     bAi:SetPoint("LEFT", bFast, "RIGHT", 12, 0)
+    local bApiCfg = CreateWoWNativeButton(secEng, 376, 24, "Configurer / Créer ma clé API gratuite (Groq, Gemini, DeepL...)", function()
+        QueueOpenApiSettingsWindow()
+    end)
+    bApiCfg:SetPoint("TOPLEFT", bFast, "BOTTOMLEFT", 0, -8)
+    bApiCfg:SetSelected(true, 1.0, 0.78, 0.15)
     table.insert(optRefreshCallbacks, function()
         bFast:SetSelected(PGMLingoWoWDB.engine ~= "AI", 0.20, 0.90, 0.35)
         bAi:SetSelected(PGMLingoWoWDB.engine == "AI", 1.0, 0.78, 0.15)
     end)
 
-    local secDirect = CreateWoWSectionBox(p1, 0, -186, 396, 114, "Canaux verrouillés en Direct (0 ms sans traduction)")
+    local secDirect = CreateWoWSectionBox(p1, 0, -216, 396, 114, "Canaux verrouillés en Direct (0 ms sans traduction)")
     local directChannels = {
         { key = "GUILD", label = "Guilde (/g)" },
         { key = "PARTY", label = "Groupe (/p)" },
@@ -2379,6 +2391,10 @@ SLASH_PGMLINGO1 = "/pgm"
 SLASH_PGMLINGO2 = "/pgmlingo"
 SlashCmdList["PGMLINGO"] = function(msg)
     local cmd = string.lower(string.gsub(msg or "", "^%s*(.-)%s*$", "%1"))
+    if cmd == "api" or cmd == "key" or cmd == "cle" or cmd == "clé" or cmd == "cles" or cmd == "clés" then
+        QueueOpenApiSettingsWindow()
+        return
+    end
     if cmd == "bug" or cmd == "report" or cmd == "feedback" or cmd == "retour" then
         if OpenOptionsOnTab then OpenOptionsOnTab(4, "BUG") end
         return
